@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16T11:40:52.007487+00:00",
+  "generated_at": "2026-12-17T05:39:34.570894+00:00",
   "status": "healthy",
   "generator_sha256": "7eca17090e0213ce76498f12d874d95363fe167ae216da95cd6a2b7eb6c377ec",
-  "config_sha256": "5d81a3786f9bd7db47156f453bd67c37d87d09a2e0b03c230edcbd4fa98525bb",
+  "config_sha256": "ba88981b73f0b12831b113fcf559e3e33e3c0aed7c731711e3c4f5dfac3824f5",
   "sources": [
     {
       "name": "Johnshall",
       "url": "https://johnshall.github.io/Shadowrocket-ADBlock-Rules-Forever/sr_cnip_ad.conf",
       "mode": "online",
-      "sha256": "dee10b0f1dd79ca9518277b947d5fb9a151bdaa65becfb47388b05816421525e"
+      "sha256": "473ce8b93f4452706bd6a7b8131f27ac8380b9258bd56844c6441432d4eed7eb"
     },
     {
       "name": "WeChat",
@@ -195,7 +195,7 @@
       "name": "OpenAI MetaCubeX",
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/openai.json",
       "mode": "online",
-      "sha256": "2f4fd1bbdd7405282ffaa76f112ba30cce36b519349848fc821f68bb3b784b76"
+      "sha256": "03e9dbeccd09341c1f116f1009945e872038449e1957c4fd77fa15b3af1f88d5"
     }
   ]
 }
