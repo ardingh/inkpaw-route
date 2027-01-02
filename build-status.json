@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01T06:36:16.281871+00:00",
+  "generated_at": "2027-01-02T05:53:42.426524+00:00",
   "status": "healthy",
   "generator_sha256": "7eca17090e0213ce76498f12d874d95363fe167ae216da95cd6a2b7eb6c377ec",
-  "config_sha256": "093dcacee35c7882750aaa08c0dbb085ea763efa4a00411590371e634469d8de",
+  "config_sha256": "6067cc515ecceccbe447530ed997ee360434aee4d61024377336ffb0180cef44",
   "sources": [
     {
       "name": "Johnshall",
       "url": "https://johnshall.github.io/Shadowrocket-ADBlock-Rules-Forever/sr_cnip_ad.conf",
       "mode": "online",
-      "sha256": "d0bd77b4aa54ebb51019db22286f9d1510ff84a7803ca0c3e466adefda6eaeb5"
+      "sha256": "814f850ca4df0ad05de41df4c5e1f7535ef406a2f1198db43cacb11ebcc5be5f"
     },
     {
       "name": "WeChat",
